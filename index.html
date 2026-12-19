@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Word Rush - Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f1726;
+      --card: #182338;
+      --border: #2a3b5c;
+      --text: #eef3fb;
+      --muted: #b6c3da;
+      --accent: #f5c542;
+      --link: #56c7e8;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f4f6fa;
+        --card: #ffffff;
+        --border: #d7dfec;
+        --text: #182235;
+        --muted: #4b5a75;
+        --accent: #b87b00;
+        --link: #0b69a3;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+    p, li { color: var(--text); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--link); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: rgba(127, 148, 184, 0.16);
+    }
+    .notice {
+      padding: 12px 16px;
+      border-left: 4px solid var(--accent);
+      background: rgba(245, 197, 66, 0.10);
+      border-radius: 6px;
+      margin: 16px 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy - Word Rush</h1>
+    <div class="meta">
+      <strong>Developer:</strong> Darderdor<br>
+      <strong>Package ID:</strong> <code>com.darderdor.wordrush</code><br>
+      <strong>Effective Date:</strong> December 17, 2026
+    </div>
+
+    <p>
+      Darderdor ("we", "us", or "our") built the game <strong>Word Rush</strong> as an ad-supported
+      free-to-play game with an optional one-time in-app purchase. This page explains what data the app
+      and its integrated services handle, why it is used, and how you can manage your choices.
+    </p>
+
+    <h2>1. Information Handled by Third-Party Services</h2>
+    <p>Word Rush uses a small set of official platform and monetization SDKs. We do not operate our own custom tracking backend.</p>
+    <ul>
+      <li>
+        <strong>Google Play Games Services v2:</strong> When you choose to sign in with Google Play Games,
+        Google processes your Play Games player profile and game activity (Achievements, Leaderboards, and
+        Saved Games cloud progress) so you can sync progression across your Android devices and Google Play Games on PC.
+        Review Google's Privacy Policy at <a href="https://policies.google.com/privacy" rel="noopener noreferrer">https://policies.google.com/privacy</a>.
+      </li>
+      <li>
+        <strong>Unity LevelPlay Rewarded Ads:</strong> Word Rush shows optional, player-initiated rewarded video ads only
+        (<code>second_wind</code> and <code>free_reroll</code>). There are zero forced interstitial or banner ads.
+        On supported Android versions, Unity LevelPlay and its mediated ad partners may access your device Advertising ID
+        (<code>AD_ID</code>), IP-derived region, and basic device signals for ad delivery, frequency capping, and fraud prevention.
+        Review Unity's Privacy Policy at <a href="https://unity.com/legal/privacy-policy" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a>.
+      </li>
+      <li>
+        <strong>Google Play Billing (Unity IAP):</strong> If you purchase the optional <code>Remove Ads</code> pack
+        (<code>com.darderdor.wordrush.remove_ads</code>), Google Play processes the payment and returns purchase
+        acknowledgment tokens so the app can unlock your ad-free entitlement and restore past purchases across devices.
+        We never receive your credit card or payment instrument details.
+      </li>
+    </ul>
+
+    <h2>2. Local Storage on Your Device</h2>
+    <p>
+      Run checkpoints, unlocked Compendium entries, settings preferences (such as Audio, Haptics, and Defeat Tone),
+      and ad-consent preferences are stored locally in your device's app storage so you can resume interrupted runs offline.
+      Uninstalling Word Rush removes local app storage from your device.
+    </p>
+
+    <h2>3. Permissions Used</h2>
+    <ul>
+      <li><code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code>: Required for optional Google Play Games sync, rewarded ads, and Google Play purchases.</li>
+      <li><code>com.google.android.gms.permission.AD_ID</code>: Used by Unity LevelPlay when personalized advertising is consented.</li>
+      <li><code>android.permission.VIBRATE</code>: Used for optional tactile gameplay haptics (can be toggled off in Settings).</li>
+    </ul>
+    <p>Word Rush does not request access to your location, camera, microphone, contacts, SMS, or external photos/files.</p>
+
+    <h2>4. Your Privacy &amp; Ad Choices</h2>
+    <ul>
+      <li>
+        <strong>In-Game Consent Prompt:</strong> On first launch and anytime inside <strong>Settings -&gt; Privacy &amp; Ads</strong>,
+        you can switch between Personalized Ads and Non-Personalized Ads before rewarded ads initialize.
+      </li>
+      <li>
+        <strong>Android System Controls:</strong> You can reset or delete your Android Advertising ID at any time under
+        Android <strong>Settings -&gt; Privacy -&gt; Ads</strong> (or <strong>Google -&gt; Ads</strong>).
+      </li>
+      <li>
+        <strong>Purchasing Remove Ads:</strong> Buying <code>Remove Ads</code> disables all rewarded ad requests cleanly while keeping
+        once-per-run conveniences unlocked.
+      </li>
+    </ul>
+
+    <h2>5. Deleting Your Data</h2>
+    <ul>
+      <li><strong>Local Game Data:</strong> Clear app storage or uninstall Word Rush on your device.</li>
+      <li>
+        <strong>Play Games Cloud Save:</strong> Open the Google Play Games app -&gt; Settings -&gt; Delete Play Games account &amp; data
+        to remove cloud saves, achievements, and leaderboard entries linked to your Google account.
+      </li>
+    </ul>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Word Rush is intended for a general audience (13+) and is not directed at children under 13. We do not knowingly
+      collect personal information from children under 13. If you believe a child provided personal data through a linked
+      third-party service, please contact us so we can assist promptly.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy if new features or SDK versions require updated disclosures. Any updates will be posted
+      on this page with an updated effective date.
+    </p>
+
+    <h2>8. Contact</h2>
+    <div class="notice">
+      Before publishing to GitHub Pages, replace the placeholder support email below with your active Google Play Developer contact address.
+    </div>
+    <p>
+      If you have questions or requests regarding this Privacy Policy, contact Darderdor at:<br>
+      <strong>Email:</strong> <a href="mailto:privacy@darderdor.example">privacy@darderdor.example</a>
+    </p>
+  </main>
+</body>
+</html>
